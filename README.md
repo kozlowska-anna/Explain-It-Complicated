@@ -6,17 +6,15 @@ Bierzemy zwyczajne pytanie, zapisujemy je matematycznie i sprawdzamy, w którym 
 
 ## 01 · Co zostaje po odjęciu jedynki?
 
+$$
+(1+1)-1 > 1
+$$
+
+W zwykłej arytmetyce $(1+1)-1=1$. Zapisaliśmy więc, że jedynka jest większa od jedynki. Jak na początek repozytorium matematycznego idzie nam znakomicie.
+
 > Dlaczego jeden dodać jeden zazwyczaj daje więcej niż dwa?
 
-Potem pojawił się minus. Ktoś przyszedł, pobył z nami i poszedł. Czy zostaliśmy z tym samym, z czym zaczynaliśmy?
-
-$$
-1 < (1+1)-1
-$$
-
-W zwykłej arytmetyce $(1+1)-1=1$. Zapisaliśmy więc, że jedynka jest mniejsza od jedynki. Jak na początek repozytorium matematycznego idzie nam znakomicie.
-
-A przecież tę historię łatwo sobie wyobrazić.
+Od tego pytania się zaczęło. Potem pojawił się minus. Ktoś przyszedł, pobył z nami i poszedł. Czy zostaliśmy z tym samym, z czym zaczynaliśmy?
 
 Wchodzisz do sali prób. Umiesz zagrać jedną melodię. Przychodzi ktoś, kto zna inną. Uczycie się ich od siebie, a potem z kilku taktów jednej i kilku taktów drugiej układacie trzecią.
 
@@ -42,6 +40,22 @@ Całe zamieszanie wywołał minus. Wykreśla jedną osobę z listy obecności. D
 W całej historii przybyła **jedna** melodia. O ile utworów powiększył się Twój repertuar? O dwa. A repertuar drugiej osoby? Też o dwa. Razem przybyły **cztery** odpowiedzi „umiem to zagrać”.
 
 W tym rachunku można przekazać komuś cały swój repertuar i nadal go mieć.
+
+### Ile czasu mieści się w nawiasie?
+
+W naszej historii dokładnie 47 minut.
+
+$$
+\underbrace{(1+1)}_{\text{47 minut razem}}-1 > 1
+$$
+
+Zróbmy dwa zdjęcia sali. Na pierwszym siedzisz przy instrumencie, a obok stoi puste krzesło. Na drugim tak samo. Po czym poznać, na którym zdjęciu dopiero na kogoś czekasz, a na którym ktoś już wyszedł?
+
+Spróbujmy jeszcze raz. Tym razem włączmy nagrywanie dźwięku. Zagraj wszystko, co umiesz.
+
+**Odejście odwróciło przyjście. Co mogłoby odwrócić spotkanie?**
+
+A gdybyśmy na drugie nagranie musieli poczekać dziesięć lat? Może dopiero wtedy usłyszelibyśmy trzecią melodię.
 
 ### Co by było, gdyby drugie krzesło przez cały czas stało puste?
 
@@ -71,6 +85,7 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 
 ### Dla osób, którym nadal wydaje się to za proste
 
+- [Co jest odwrotnością spotkania?](01-spotkanie/czas.md) — dwa zegary, dziesięć lat i jeden bit pamięci.
 - [Rachunek na dwóch krzesłach](01-spotkanie/rachunek.md) — skąd bierze się składnik $2|C|$, kiedy obie osoby zyskują i jak odróżnić przewagę na starcie od zmiany tempa rozwoju.
 - [Kto już o tym pisał i po co?](01-spotkanie/lektury.md) — siedem publikacji o współpracy, rozstaniach i tym, co potrafimy po zamknięciu okna z AI.
 

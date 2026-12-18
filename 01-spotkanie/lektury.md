@@ -71,4 +71,4 @@ Eksperymenty dotyczyły różnych osób, zadań i miar. Żaden z nich samodzieln
 
 ---
 
-To wybór lektur do pierwszego tekstu. Zapis $1<(1+1)-1$ służy w nim jako skrót opowieści. Nie przypisujemy go autorom omawianych publikacji ani nie rozstrzygamy pierwszeństwa pomysłu.
+To wybór lektur do pierwszego tekstu. Zapis $(1+1)-1 > 1$ służy w nim jako skrót opowieści. Nie przypisujemy go autorom omawianych publikacji ani nie rozstrzygamy pierwszeństwa pomysłu.

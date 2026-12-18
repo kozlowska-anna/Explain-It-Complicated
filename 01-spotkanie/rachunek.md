@@ -16,10 +16,12 @@ $$
 Wejście i wyjście znoszą się w pierwszej współrzędnej. Repertuar zwiększa się dokładnie wtedy, gdy melodia była dla Ciebie nowa.
 
 $$
-|A| < |A\cup\{b\}| \quad\Longleftrightarrow\quad b\notin A.
+|A\cup\{b\}| > |A| \quad\Longleftrightarrow\quad b\notin A.
 $$
 
 Oto najprostsza sprawdzalna wersja wyjściowego pomysłu. Zakładamy skończony repertuar i zachowanie wszystkich wcześniej znanych utworów. Gdy już znasz melodię $b$, dostajesz równość.
+
+Czy po samym zbiorze końcowym da się odtworzyć Twój repertuar sprzed próby? [W rozdziale o czasie sprawdzamy, czy ta operacja ma odwrotność](czas.md).
 
 ## 2. Skąd bierze się dwójka?
 
@@ -87,7 +89,7 @@ $$
 
 Liczba melodii jest taka sama. Dwie z nich potrafisz jednak zagrać tylko w tej wersji świata, w której doszło do spotkania.
 
-Możemy powtórzyć takie porównanie w dowolnej późniejszej chwili $t$. Wpływ spotkania na mierzoną umiejętność oznaczmy przez $D(t)$.
+Ustalmy czas trwania próby $\tau$ na 47 minut. Od chwili rozstania odmierzamy czas $t$. Możemy porównać obie wersje historii tuż po próbie ($t=0$) lub w dowolnej późniejszej chwili. Wpływ spotkania na mierzoną umiejętność oznaczmy przez $D(t)$.
 
 $$
 D(t)=K_1(t)-K_0(t).
@@ -97,7 +99,7 @@ Oba wyniki muszą dotyczyć tej samej umiejętności i mieć te same jednostki. 
 
 ## 4. Czy korzyść może dalej rosnąć?
 
-Wybierzmy chwilę rozstania jako $t=0$. Mierzymy teraz dodatni, ciągły wskaźnik sprawności. Wprowadzamy pomocniczy model, w którym wartość początkową bez spotkania ustalamy na 1.
+Zachowujemy ten sam początek pomiaru czasu. Mierzymy teraz dodatni, ciągły wskaźnik sprawności. Wprowadzamy pomocniczy model, w którym wartość początkową bez spotkania ustalamy na 1.
 
 $$
 K_0(t)=e^{rt},\qquad K_1(t)=(1+g)e^{(r+\delta)t}.
