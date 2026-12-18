@@ -4,16 +4,16 @@
 
 ## 1. Które działanie odwraca spotkanie?
 
-Ustalmy, co opisuje stan sali. Wystarczą nam dwie informacje, liczba obecnych osób $n$ i zbiór melodii $A$, które umiesz zagrać samodzielnie.
+Zapiszmy stan jako parę $(n,A)$. Liczba $n$ mówi, ile osób jest w sali, a zbiór $A$ zawiera melodie, które umiesz zagrać samodzielnie.
 
-Jeśli ktoś tylko wejdzie i zaraz wyjdzie, stan wróci do punktu wyjścia. Jeśli w międzyczasie nauczy Cię melodii $b$, przebieg wygląda tak.
+Jeśli ktoś tylko wejdzie i zaraz wyjdzie, stan wróci do punktu wyjścia. Załóżmy teraz, że pomiędzy wejściem a wyjściem uczy Cię melodii $b$.
 
 $$
 (1,A)\longrightarrow (2,A)\longrightarrow
 (2,A\cup\{b\})\longrightarrow (1,A\cup\{b\}).
 $$
 
-Wejście i wyjście znoszą się w pierwszej współrzędnej. W drugiej zachodzi ścisła nierówność
+Wejście i wyjście znoszą się w pierwszej współrzędnej. Repertuar zwiększa się dokładnie wtedy, gdy melodia była dla Ciebie nowa.
 
 $$
 |A| < |A\cup\{b\}| \quad\Longleftrightarrow\quad b\notin A.
@@ -69,13 +69,31 @@ Prawa strona to liczba utworów, które doszły, pomniejszona o liczbę utracony
 
 ## 3. Bogatsza niż kiedy?
 
-Porównanie z własną przeszłością mierzy zmianę. Jeśli pytamy o wpływ spotkania, potrzebujemy dwóch wyników z tej samej chwili $t$.
+Oznaczmy przez $k$ liczbę melodii przed próbą. Po 47 minutach mogłabyś uzyskać wynik $K_1$ po próbie z drugą osobą albo $K_0$ po ćwiczeniu w pojedynkę. W obu przypadkach sprawdzamy, co umiesz zagrać sama.
+
+Dodajmy i odejmijmy ten sam wynik $K_0$.
 
 $$
-D(t)=K_{\text{po spotkaniu}}(t)-K_{\text{bez spotkania}}(t).
+\underbrace{K_1-k}_{\text{przyrost}} = \underbrace{K_0-k}_{\text{przyrost solo}} + \underbrace{K_1-K_0}_{\text{wpływ spotkania}}.
 $$
 
-Każdy wynik mierzymy w pojedynkę, w tych samych jednostkach. Dla jednej osoby obserwujemy tylko jeden z dwóch możliwych przebiegów. W eksperymencie z losowym przydziałem można oszacować średni efekt, porównując wyniki grup. [Laughlin opisuje taki pomysł na pomiar transferu](lektury.md#2-co-zostaje-po-pracy-w-grupie).
+W środkowym wierszu tabeli z opowieści mamy $k=1$ oraz $K_1=K_0=3$. Dostajemy $2=2+0$. Gdyby w pojedynkę udało Ci się dojść do czterech melodii, dostalibyśmy $2=3+(-1)$. W obu przypadkach Twój repertuar powiększył się o dwa utwory.
+
+**Czy zero oznacza, że nic by się nie zmieniło?** Porównaj dwa możliwe repertuary po próbie. Po spotkaniu grasz utwory ze zbioru $S_1=\{a,b,c\}$, a po samotnym ćwiczeniu ze zbioru $S_0=\{a,d,e\}$. W obu zostaje pierwsza melodia $a$.
+
+$$
+|S_1|-|S_0|=0,\qquad |S_1\setminus S_0|=2.
+$$
+
+Liczba melodii jest taka sama. Dwie z nich potrafisz jednak zagrać tylko w tej wersji świata, w której doszło do spotkania.
+
+Możemy powtórzyć takie porównanie w dowolnej późniejszej chwili $t$. Wpływ spotkania na mierzoną umiejętność oznaczmy przez $D(t)$.
+
+$$
+D(t)=K_1(t)-K_0(t).
+$$
+
+Oba wyniki muszą dotyczyć tej samej umiejętności i mieć te same jednostki. Dla jednej osoby obserwujemy tylko jeden z dwóch możliwych przebiegów. W eksperymencie z losowym przydziałem można oszacować średni efekt, porównując wyniki grup. [Laughlin opisuje taki pomysł na pomiar transferu](lektury.md#2-co-zostaje-po-pracy-w-grupie).
 
 ## 4. Czy korzyść może dalej rosnąć?
 
@@ -85,7 +103,7 @@ $$
 K_0(t)=e^{rt},\qquad K_1(t)=(1+g)e^{(r+\delta)t}.
 $$
 
-Współczynnik $g>-1$ opisuje względną różnicę w chwili rozstania. Parametr $r$ określa tempo wzrostu bez spotkania, a $\delta$ zmianę tego tempa. Dzielimy wyniki stronami.
+Współczynnik $g>-1$ opisuje względną różnicę w chwili rozstania. Parametr $r$ określa względne tempo wzrostu bez spotkania, a $\delta$ zmianę tego tempa. Podzielmy wynik po spotkaniu przez odpowiadający mu wynik bez spotkania.
 
 $$
 R(t)=\frac{K_1(t)}{K_0(t)}=(1+g)e^{\delta t}.
@@ -99,7 +117,9 @@ $$
 
 Tabela pokazuje iloraz $R$. W pierwszym wierszu przewaga względna wynosi stale 20%. W drugim pomiar tuż po rozstaniu zupełnie przeoczyłby późniejszą korzyść. W trzecim początkowa przewaga znika po około $\ln(1{,}2)/0{,}02\approx9{,}12$ jednostki czasu.
 
-W tym modelu dwa dokładne pomiary ilorazu w różnych chwilach pozwalają wyznaczyć zmianę tempa.
+**Czy przewaga może rosnąć, choć względne tempo rozwoju się nie zmieniło?** Tak. Gdy $\delta=0$, iloraz $R(t)=1+g$ jest stały, a różnica $D(t)=g e^{rt}$ dla $g>0$ i $r>0$ rośnie. Załóżmy, że w pewnej chwili oba wyniki wynoszą 12 i 10. Po ich podwojeniu mamy 24 i 20. Różnica wzrosła z 2 do 4, a przewaga względna nadal wynosi 20%.
+
+W tym modelu dwie dokładne wartości ilorazu w różnych chwilach pozwalają wyznaczyć zmianę względnego tempa wzrostu.
 
 $$
 \delta=\frac{\ln R(t_2)-\ln R(t_1)}{t_2-t_1},\qquad t_2>t_1.

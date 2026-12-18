@@ -6,11 +6,15 @@ Bierzemy zwyczajne pytanie, zapisujemy je matematycznie i sprawdzamy, w którym 
 
 ## 01 · Co zostaje po odjęciu jedynki?
 
+> Dlaczego jeden dodać jeden zazwyczaj daje więcej niż dwa?
+
+Potem pojawił się minus. Ktoś przyszedł, pobył z nami i poszedł. Czy zostaliśmy z tym samym, z czym zaczynaliśmy?
+
 $$
 1 < (1+1)-1
 $$
 
-W arytmetyce wyszło nam właśnie, że jedynka jest mniejsza od jedynki. Jak na początek repozytorium matematycznego idzie nam znakomicie.
+W zwykłej arytmetyce $(1+1)-1=1$. Zapisaliśmy więc, że jedynka jest mniejsza od jedynki. Jak na początek repozytorium matematycznego idzie nam znakomicie.
 
 A przecież tę historię łatwo sobie wyobrazić.
 
@@ -30,10 +34,10 @@ Całe zamieszanie wywołał minus. Wykreśla jedną osobę z listy obecności. D
 
 | Chwila | Osoby w sali | Twój repertuar | Repertuar drugiej osoby |
 |---|---:|---|---|
-| Przed spotkaniem | 1 | A | B |
-| Po wymianie | 2 | A, B | A, B |
-| Po wspólnym komponowaniu | 2 | A, B, C | A, B, C |
-| Po wyjściu jednej osoby | 1 | A, B, C | A, B, C |
+| Przed spotkaniem | 1 | a | b |
+| Po wymianie | 2 | a, b | a, b |
+| Po wspólnym komponowaniu | 2 | a, b, c | a, b, c |
+| Po wyjściu jednej osoby | 1 | a, b, c | a, b, c |
 
 W całej historii przybyła **jedna** melodia. O ile utworów powiększył się Twój repertuar? O dwa. A repertuar drugiej osoby? Też o dwa. Razem przybyły **cztery** odpowiedzi „umiem to zagrać”.
 
@@ -41,17 +45,21 @@ W tym rachunku można przekazać komuś cały swój repertuar i nadal go mieć.
 
 ### Co by było, gdyby drugie krzesło przez cały czas stało puste?
 
-Tu zaczyna się kłopot z dowodem. Miałaś przecież 47 minut. Może sama napisałabyś w tym czasie dwie melodie. A może trzy.
+Tu zaczyna się kłopot z dowodem. Miałaś przecież 47 minut i znałaś już jedną melodię. Może sama dopisałabyś drugą. Może też trzecią. A gdyby to był wyjątkowo dobry dzień?
 
 Żeby sprawdzić, ile dało Ci spotkanie, trzeba porównać dwie wersje tego samego popołudnia. W obu na końcu grasz sama.
 
-| Repertuar po wspólnej próbie | Możliwy repertuar po ćwiczeniu w pojedynkę | Różnica |
+| Po spotkaniu | Po samodzielnej próbie | Różnica |
 |---:|---:|---:|
 | 3 | 2 | +1 |
 | 3 | 3 | 0 |
 | 3 | 4 | −1 |
 
-Możesz więc wyjść ze spotkania bogatsza, niż na nie przyszłaś, i nadal nie wiedzieć, czy zawdzięczasz to właśnie spotkaniu. Badacze próbują odtworzyć brakującą wersję popołudnia za pomocą grupy kontrolnej.
+W środkowym wierszu masz na koniec trzy melodie w obu wersjach popołudnia. **Przybyły Ci dwie. Wpływ spotkania na ich liczbę wyniósł zero.**
+
+A przecież obie nowe melodie mogłyby być zupełnie inne.
+
+Każdy wiersz opisuje inny możliwy świat. Nie przeżyjemy tego samego popołudnia dwa razy. W eksperymencie możemy za to porównać wyniki dwóch losowo utworzonych grup i oszacować, ile przeciętnie dało spotkanie.
 
 ### A jeżeli trzecia melodia była najmniej ważna?
 

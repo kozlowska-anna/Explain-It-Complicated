@@ -34,16 +34,16 @@ Warto zauważyć różnicę między modelami. W naszej tabeli policzyliśmy wył
 
 Badaczy interesowało, czy praca w zespole poprawia późniejsze samodzielne rozwiązywanie problemów. Badani rozwiązywali cztery zadania polegające na rozszyfrowaniu przyporządkowania liter do liczb. Pracowali w trójkach albo indywidualnie, w pięciu różnych sekwencjach. Już jedno zadanie grupowe wystarczyło, żeby zaobserwować korzyść przy kolejnych indywidualnych próbach. Zakres wniosku ograniczają rodzaj zadań i czas obserwacji.
 
-**Patrick R. Laughlin (2011)**, [*Group Problem Solving*, rozdział 7](https://academic.oup.com/princeton-scholarship-online/book/15276/chapter-abstract/169813755), s. 109–123.
+**Patrick R. Laughlin (2011)**, [*Group-to-Individual Problem-Solving Transfer*](https://doi.org/10.23943/princeton/9780691147918.003.0007), w książce *Group Problem Solving*, rozdział 7, s. 109–123.
 
-W książce autor opisuje prosty schemat pomiaru, który można zastosować do naszej opowieści.
+W książce autor opisuje prosty schemat pomiaru, który można zastosować do naszej opowieści. Litera I oznacza pracę indywidualną, G oznacza pracę w grupie.
 
 | Przebieg | Etap I | Etap II | Etap III |
 |---|---|---|---|
 | IGI | samodzielnie | w grupie | samodzielnie |
 | III | samodzielnie | samodzielnie | samodzielnie |
 
-Wyniki porównujemy w trzecim etapie. W ten sposób uwzględniamy także to, ile daje samo ćwiczenie. To osobny przykład metodologiczny. W artykule z 2008 r. autorzy użyli sekwencji czteroetapowych.
+W trzecim etapie wszyscy rozwiązują zadania samodzielnie. Jeśli osoby z grupy IGI uzyskują średnio lepszy wynik niż osoby z grupy III, mamy przesłankę, że ze wspólnej pracy wyniosły coś więcej, niż dałaby sama praktyka. Ten trzyetapowy schemat opisano w rozdziale książki. W artykule z 2008 r. autorzy użyli sekwencji czteroetapowych.
 
 ## 3. Które części mnie zostają po Tobie?
 
@@ -63,7 +63,7 @@ Autorzy rozróżnili osiągnięcia podczas korzystania z technologii (*effects w
 
 W losowo przydzielonych warunkach studenci poznawali nowe zagadnienie i pisali esej z dostępem do AI albo bez niego. Późniejsze sprawdziany wykonywali samodzielnie. Grupa z wcześniejszym dostępem do AI uzyskała bezpośrednio po nauce wynik wyższy o 0,27 odchylenia standardowego. Przewaga w teście utrzymała się po tygodniu. W samodzielnie pisanych po tygodniu esejach poprawiły się także styl i trafność wypowiedzi.
 
-**Emma Wiles i współautorzy (2026)**, [*Generative AI and the temporary upskilling of knowledge workers*](https://pubmed.ncbi.nlm.nih.gov/42934398/), *Nature Human Behaviour*.
+**Emma Wiles i współautorzy (2026)**, [*Generative AI and the temporary upskilling of knowledge workers*](https://doi.org/10.1038/s41562-026-02566-6), *Nature Human Behaviour*. [Abstrakt w PubMed](https://pubmed.ncbi.nlm.nih.gov/42934398/).
 
 W eksperymencie z udziałem 487 konsultantów dostęp do ChatGPT i szkolenie z jego użycia poprawiły wyniki w zadaniach z analizy danych. W późniejszych samodzielnych odpowiedziach na pytania techniczne badacze nie znaleźli dowodów na przewagę tej grupy.
 
