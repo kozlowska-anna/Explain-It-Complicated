@@ -2,7 +2,7 @@
 
 *Jeśli potrafisz wyjaśnić to prosto, spróbuj jeszcze raz.*
 
-Bierzemy zwyczajne pytanie, zapisujemy je matematycznie (kwintesencja Math slop) i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
+Bierzemy zwyczajne pytanie, zapisujemy je matematycznie (kwintesencja Math Slopu) i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
 
 ## 01 · Co zostaje po odjęciu jedynki?
 
