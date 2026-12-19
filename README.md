@@ -4,20 +4,6 @@
 
 Bierzemy zwyczajne pytanie, zapisujemy je matematycznie i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
 
-## Pierwszy aksjomat Math Slopu
-
-**Wszystko będziemy teraz rozważać za pomocą Math Slopu.**
-
-*A tymczasem w serialu „Ludzie. Instrukcja obsługi.”…*
-
-> — NIMA, czy decyzja o stosowaniu Math Slopu do wszystkich decyzji została podjęta za pomocą Math Slopu?
->
-> — Nie.
->
-> — Czyli mamy problem logiczny?
->
-> — Nie. Mamy pierwszy aksjomat.
-
 ## 01 · Co zostaje po odjęciu jedynki?
 
 $$
