@@ -21,7 +21,7 @@ Wszystko zaczęło się niewinnie, od przeglądania repozytoriów na GitHubie i 
 
 Na każdym kolejnym etapie możemy oszczędzać wysiłek, ale też rezygnować z pewnej części procesu myślowego.
 
-**Człowiek:** Predykcja tekstu. Już na tym etapie mam wątpliwości. Co nie znaczy, że wyłączyłam podpowiedzi. Patrzę na nie, czasem używam, ale staram się nie zapomnieć, co sama chciałam napisać.
+**Człowiek:** Predykcja tekstu. Już na tym etapie mam wątpliwości. Co nie znaczy, że wyłączyłam podpowiedzi. Patrzę na nie, czasem używam, ale **staram się nie zapomnieć, co sama chciałam napisać.**
 
 **AI:** Czyli technologia oszczędza Ci wysiłku pisania, ale dokłada wysiłek ochrony własnej intencji.
 
