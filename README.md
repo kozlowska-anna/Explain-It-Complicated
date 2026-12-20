@@ -1,4 +1,4 @@
-# Explain It Complicated
+# Explain It Complicated - Math Slop
 
 *Jeśli potrafisz wyjaśnić to prosto, spróbuj jeszcze raz.*
 
