@@ -4,7 +4,7 @@
 
 Bierzemy zwyczajne pytanie, zapisujemy je matematycznie (kwintesencja Math Slopu) i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
 
-## 01 · Co zostaje po odjęciu jedynki?
+## 01 · Czy 1 + 1 może być wieksze od 2?
 
 $$
 (1+1)-1 > 1
