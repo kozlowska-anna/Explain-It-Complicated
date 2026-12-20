@@ -1,4 +1,4 @@
-# Explain It Complicated™ - Math Slop
+# Explain It Complicated™ - [Math Slop]
 
 "Because explaining it simply didn't work."
 
