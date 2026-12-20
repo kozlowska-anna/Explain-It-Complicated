@@ -93,6 +93,10 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 
 **Forward development. Backward progress.** Co zostaje po dziesięciu poprawkach, jeśli na koniec wracamy do pierwszej wersji? [O cofaniu produktu, którego nie da się cofnąć razem z doświadczeniem](02-reverse-engineer/README.md).
 
+## 03 · Trening bez wiedzy trenowanego
+
+**Czy AI uczy mnie, jak być mną?** Od predykcji tekstu i emotikonek do nieświadomego treningu człowieka, głosu Vale oraz nadwyżki interakcyjnej. [Cały odcinek](03-trening-czlowieka/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
