@@ -89,6 +89,10 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 - [Rachunek na dwóch krzesłach](01-spotkanie/rachunek.md) — skąd bierze się składnik $2|C|$, kiedy obie osoby zyskują i jak odróżnić przewagę na starcie od zmiany tempa rozwoju.
 - [Kto już o tym pisał i po co?](01-spotkanie/lektury.md) — siedem publikacji o współpracy, rozstaniach i tym, co potrafimy po zamknięciu okna z AI.
 
+## 02 · Senior Reverse Engineer
+
+**Forward development. Backward progress.** Co zostaje po dziesięciu poprawkach, jeśli na koniec wracamy do pierwszej wersji? [O cofaniu produktu, którego nie da się cofnąć razem z doświadczeniem](02-reverse-engineer/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
