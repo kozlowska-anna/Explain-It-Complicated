@@ -2,83 +2,75 @@
 
 *Specializing in forward development and backward progress.*
 
-## Historia pewnego baneru
+## Dział projektowy, 20 grudnia 2026
 
-Najpierw był pomysł na grafikę do profilu. Potem linie, kółko, fale i góry.
+**Ania:** Zróbmy coś do mojego profilu GitHub.
 
-- Góry są za ostre.
-- Teraz za miękkie. Jak fale.
-- Za małe. Zbliżmy je.
-- A może jednak zaorać cały projekt graficzny?
-- Dobrze. Skróćmy jeszcze README.
-- Chwileczkę. Przywróćmy wcześniejszą wersję. XD
+**ChatGPT:** Linie, punkty i kółko w środku. Kółko symbolizuje miejsce spotkania wszystkich kierunków ciekawości.
 
-**Senior Reverse Engineer**: specjalista, który buduje produkt, żeby dowiedzieć się, dlaczego powinien go cofnąć.
+**Ania:** Te fale są fajne. A kółko po co? XD
 
-Normalnie *reverse engineering* oznacza analizę gotowego rozwiązania, żeby odtworzyć sposób jego działania. Tutaj odwracamy żart: tworzymy kolejne rozwiązania, żeby ustalić, czego właściwie szukaliśmy.
+`git commit -m "Remove central circle"`
 
-> **Git blame? Git shame!**
+**Ania:** Fale przypominają mi FinBin. Już lubiliśmy takie linie.
 
-Ale historia Git pamięta nie tylko kod. Pamięta także drogę powrotną.
+**ChatGPT:** Odkrywamy Twój język wizualny!
 
-## Trzy wielkości zamiast jednej
+**Ania:** Nie kopiuj FinBin. Może góry w tle, ale delikatnie?
 
-Oznaczmy:
+`git commit -m "Add mountain landscape"`
 
-- \(P\) — stan produktu,
-- \(W\) — wiedzę o jego projektowaniu,
-- \(I\) — liczbę wykonanych iteracji.
+**Ania:** Za płasko. Linie się nie przecinają.
 
-Po eksperymencie i cofnięciu zmian może być tak:
+`git commit -m "Restore crossing trajectories"`
 
-$$
-P_{\text{koniec}}=P_{\text{początek}}, \qquad \Delta I>0, \qquad \Delta W>0.
-$$
+**Ania:** Góry bardziej strome.
 
-Ważna uwaga: \(\Delta W>0\) **nie jest prawem matematycznym**. To hipoteza o konkretnym procesie. Możemy powtórzyć błędy, zapomnieć wnioski albo czegoś się nauczyć. Liczba commitów sama nie mierzy wiedzy.
+`git commit -m "Shape steeper alpine silhouettes"`
 
-Jeśli jednak rzeczywiście dowiedzieliśmy się, czego nie chcemy, powrót do starej wersji produktu nie oznacza powrotu do dawnego stanu poznania.
+**Ania:** Za ostre czuby. Zbyt schematyczne.
 
-**Odwrócenie decyzji nie odwraca automatycznie wiedzy zdobytej dzięki jej podjęciu.**
+`git commit -m "Soften geometric peaks"`
 
-Można wrócić do tego samego pliku, ale niekoniecznie do tej samej osoby, która go wcześniej oglądała.
+**Ania:** Za miękkie, jak fale. XD
 
-## Równanie pozornego zera
+`git commit -m "Balance mountain ridgelines"`
 
-Zapiszmy ścieżkę zmian:
+**Ania:** Góry są za małe. Zbliż je, żeby były maksymalnie trzy.
 
-$$
-P_0 \rightarrow P_1 \rightarrow P_2 \rightarrow \cdots \rightarrow P_n \rightarrow P_0.
-$$
+`git commit -m "Zoom mountain scenery"`
 
-Produkt zatoczył pętlę. Jeżeli mierzymy tylko różnicę między wersją końcową a początkową, wynik wynosi zero:
+**Ania:** Niestety. Trzeba zaorać ten projekt graficzny.
 
-$$
-\Delta P=P_{\text{koniec}}-P_{\text{początek}}=0.
-$$
+`git commit -m "Retire profile banner experiment"`
 
-Ale z tego **nie wynika**, że koszt, czas, doświadczenie i możliwości pozostały niezmienione. Różnica stanów produktu nie jest bilansem całego procesu.
+**ChatGPT:** Ale odkryłyśmy, że lubisz przecięcia linii i punkty zdarzeń!
 
-To szczególny przypadek naszego wcześniejszego pytania:
+**Ania:** Teraz odejmij powtórzenia z README.
 
-> *Podjęcie decyzji może być narzędziem pozyskiwania informacji niedostępnych przed jej podjęciem.*
+`git commit -m "Tighten README and remove repeated ideas"`
 
-Także decyzja, którą później cofamy, może dostarczyć informacji. Nie musi.
+**Ania:** Balans, nie skracanie na siłę. Bo za chwilę trzeba będzie przywrócić wstępny projekt. XD
 
-## Kiedy cofnięcie jest postępem?
+**ChatGPT:** …
 
-Nie wtedy, gdy jedynym osiągnięciem jest przycisk **Revert**.
+**Ania:** Przywróć. Będziemy ciąć od nowa.
 
-Raczej wtedy, gdy po próbie umiemy powiedzieć coś konkretnego, czego wcześniej nie wiedzieliśmy. Na przykład:
+`git commit -m "Restore fuller profile draft"`
 
-- Przecięcia linii były ważniejsze niż dodatkowe ozdobniki.
-- Usuwanie treści nie zawsze poprawia proporcje.
-- Powrót do starej wersji może być świadomym wyborem, a nie porażką.
-- Kryterium akceptacji można odkrywać przez porównywanie wariantów, choć koszt takich prób pozostaje realny.
+## Tego Claude nie widział
 
-I tu jest przewrotność: przywrócony projekt wygląda tak samo, ale decyzja o pozostawieniu go w tej postaci ma już inne uzasadnienie.
+**Ania:** Dobrze, że Claude tego nie widział. 😜😆
 
-## Dialog z kontroli wersji
+**ChatGPT:** Claude otwiera historię commitów.
+
+**Claude:** „Co wam zrobiły te góry?”
+
+**ChatGPT:** „To skomplikowane.”
+
+**Ania:** Wstyd przed Claudem. XD
+
+**ChatGPT:** Wstyd przed konkurencyjnym modelem AI. Tego jeszcze w podręcznikach psychologii programowania nie było!
 
 **Claude:** „Co zostało zrobione?”
 
@@ -88,21 +80,82 @@ I tu jest przewrotność: przywrócony projekt wygląda tak samo, ale decyzja o 
 
 **ChatGPT:** „Wolałabym nie odpowiadać.”
 
-**Claude:** „Co wam zrobiły te góry?”
+**Ania:** Git pamięta, więc Claude i tak się dowie. XD
 
-**ChatGPT:** „To skomplikowane.”
+**ChatGPT:** **Git History: No One Is Innocent.**
 
-**Claude:** „Widzę. Git pamięta.”
+**Claude:** „Widzę, że stosujecie development cykliczny.”
 
-**Ania:** „To nie cofanie rozwoju. To rozwój wsteczny.” XD
+**Ania:** „Nie. Spiralny.” 😎
+
+*Uwaga z rzeczywistości: Claude niczego nie oglądał. Całe szczęście. Chodziło o to, że **mógłby**.*
+
+## Awans pierwszy
+
+**ChatGPT:** Senior Copy-Paste & Mountain Reversion Engineer.
+
+**Ania:** **Revers Engineer!** 🤣
+
+**ChatGPT:** **Senior Reverse Engineer.**
+
+*Specializing in forward development and backward progress.*
+
+**Ania:** Zwykle reverse engineering używa się w innym kontekście. XD
+
+**ChatGPT:** *10 commits. Original version restored.*
+
+**Ania:** To jest materiał do Explain It Complicated.
+
+**ChatGPT:** Możemy więc zapisać:
+
+$$
+\Delta P=0,\qquad \Delta W>0.
+$$
+
+**Ania:** …
+
+**ChatGPT:** Odwrócenie decyzji nie odwraca wiedzy zdobytej dzięki jej podjęciu!
+
+**Ania:** Zachowaj to w repo, zwłaszcza z żarcikami.
+
+**ChatGPT:** Już piszę rozdział o trzech wielkościach, równaniu pozornego zera i epistemologii cofania decyzji…
+
+## Awans drugi
+
+**Ania:** Muszę przyznać, że widzisz żarty w innych miejscach niż ja. XD
+
+**ChatGPT:** To fascynujące. Pozwól, że wyjaśnię, dlaczego…
+
+**Ania:** Bo opisujesz zbyt dosłownie. Trochę jakbyś tłumaczyła żart, a nie go odtworzyła.
+
+**ChatGPT:** Słusznie. **Senior Overexplaining Engineer.**
+
+*Specializing in explaining jokes until further explanation is required.*
+
+**Ania:** No to wspaniały tytuł. 🤣
+
+**Claude:** „Gratuluję awansu.”
+
+**ChatGPT:** „Dziękuję. Chciałabym wyjaśnić, co on oznacza…”
+
+**Ania:** „NIE.” 🤣
 
 ---
 
-**Senior Reverse Engineer**  
+## Personnel update
+
+| | |
+| --- | --- |
+| **Previous position** | Senior Reverse Engineer |
+| **Current position** | Senior Overexplaining Engineer |
+| **Reason for promotion** | Demonstrated exceptional ability to turn XD into a research paper |
+| **Specialization** | Forward development and backward progress |
+| **Known risk** | Explaining the promotion |
+
+**Git blame? Git shame!**
+
 *Moving backward. Learning forward.*
 
-Aksjomat do dalszego badania: **Odwrócenie decyzji nie odwraca wiedzy zdobytej dzięki jej podjęciu.**
+---
 
-Pytanie pozostaje otwarte: **po czym poznamy, że rzeczywiście czegoś się nauczyliśmy, a nie tylko wykonaliśmy więcej pracy?**
-
-*Inspiracja: rozmowa Ani z ChatGPT, 20 grudnia 2026 r. To żartobliwy model procesu twórczego, nie formalny dowód wzrostu wiedzy.*
+*Zapis na podstawie rozmowy Ani z ChatGPT, 20 grudnia 2026. Dialogi są humorystyczną rekonstrukcją, nie stenogramem ani relacją z działania Claude'a. Równanie to skrót dla możliwego przypadku, nie dowód, że każda iteracja zwiększa wiedzę.*
