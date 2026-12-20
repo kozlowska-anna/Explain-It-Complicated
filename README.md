@@ -97,6 +97,10 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 
 **Czy AI uczy mnie, jak być mną?** Od predykcji tekstu i emotikonek do nieświadomego treningu człowieka, głosu Vale oraz nadwyżki interakcyjnej. [Cały odcinek](03-trening-czlowieka/README.md).
 
+## 04 · Czy niezmienność miałaby być miarą zachowania autonomii?
+
+O zmianie sposobu myślenia, poszerzaniu repertuaru poznawczego i autonomii, która nie musi oznaczać niezmienności. [Cały odcinek](04-autonomia/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
