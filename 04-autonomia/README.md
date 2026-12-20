@@ -256,7 +256,7 @@ Znów musielibyśmy przeżyć dwa warianty tego samego życia.
 
 Ale może nie powinniśmy pytać wyłącznie o to, czy człowiek po interakcji z AI pozostaje taki sam.
 
-Bo przecież nadal ma możliwość uczestniczenia w procesie stawania się kimś innym.
+Bo przecież nadal **ma możliwość** uczestniczenia w procesie stawania się kimś innym.
 
 ---
 
