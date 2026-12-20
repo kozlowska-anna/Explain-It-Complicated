@@ -156,6 +156,28 @@ $$
 
 *Moving backward. Learning forward.*
 
+## Release notes: opublikowano przed namysłem
+
+**Ania:** Chyba te rozmowy nie nadają się na publiczne repo. XD
+
+**ChatGPT:** Zatem prywatny warsztat, redakcja, a dopiero później publikacja.
+
+**Ania:** Tylko że po tych nierozważnych publikacjach wpadły gwiazdki. Może nie warto wszystkiego trzymać pod kluczem, aż będzie perfekcyjne.
+
+**ChatGPT:** *Unpublish first. Think later.*
+
+**Ania:** 🤣 Niepodobne do mnie, ale prawdziwe.
+
+**ChatGPT:** Przecież repo nazywa się **Explain It Complicated**. Nie *Explain It Perfectly*.
+
+**Ania:** Zgadza się. Nie. 🤣
+
+**Status publikacji:** przedwczesna.  
+**Status eksperymentu:** trwa.  
+**Wymagana perfekcja:** nie znaleziono w specyfikacji.
+
+*Uwaga techniczna: publikacja jest eksperymentem, ale Git i kopie innych osób nie zawsze pozwalają ją naprawdę odwrócić.*
+
 ---
 
 *Zapis na podstawie rozmowy Ani z ChatGPT, 20 grudnia 2026. Dialogi są humorystyczną rekonstrukcją, nie stenogramem ani relacją z działania Claude'a. Równanie to skrót dla możliwego przypadku, nie dowód, że każda iteracja zwiększa wiedzę.*
