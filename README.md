@@ -1,6 +1,6 @@
 # Explain It Complicated™ [Math Slop]
 
-"Because explaining it simply didn't work."
+##"Because explaining it simply didn't work."
 
 Bierzemy zwyczajne pytanie, zapisujemy je matematycznie (kwintesencja Math Slopu) i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
 
