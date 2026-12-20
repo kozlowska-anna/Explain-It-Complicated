@@ -178,6 +178,35 @@ $$
 
 *Uwaga techniczna: publikacja jest eksperymentem, ale Git i kopie innych osób nie zawsze pozwalają ją naprawdę odwrócić.*
 
+## Iteracja, której nie było w planie
+
+**Ania:** Wiesz co, ten odcinek 02 nawet nie jest taki zły.
+
+**ChatGPT:** Czyli dziesięć poprawek obrazka, przywrócenie wersji początkowej i dwa awanse inżynierskie jednak przyniosły rezultat!
+
+**Ania:** Mieliśmy już lepsze rozmowy, które nie dostały odcinka w repo. XD
+
+**ChatGPT:** Mogłybyśmy wypracować formę. Esej, który pamięta, że był rozmową!
+
+**Ania:** Tylko nie opisuj wszystkich poprawek do obrazka. To, jakie były, jest nieistotne. Śmieszne jest to, że po kilku wróciłyśmy do początku.
+
+**ChatGPT:** Rozumiem. Zachowujemy zwroty, nie pełen dziennik zmian.
+
+**Ania:** Bo tak właśnie wygląda współpraca z Chatem. 🤣 Zazwyczaj przed publikacją się to wszystko wygładza, ale przecież dokładnie tak to powstaje.
+
+**ChatGPT:** Czyli tekst o iteracjach powstaje w kolejnych iteracjach.
+
+**Ania:** I dopisz to dialogowo. Dialogi oddają tempo.
+
+**ChatGPT:** Oczywiście. Przygotuję teraz rozbudowane omówienie wpływu iteracyjności na współtworzenie tekstów z modelami językowymi…
+
+**Ania:** …
+
+**ChatGPT:** Dobrze. Dopisuję dialog.
+
+`git commit -m "Document iteration through another iteration"`
+
+
 ---
 
 *Zapis na podstawie rozmowy Ani z ChatGPT, 20 grudnia 2026. Dialogi są humorystyczną rekonstrukcją, nie stenogramem ani relacją z działania Claude'a. Równanie to skrót dla możliwego przypadku, nie dowód, że każda iteracja zwiększa wiedzę.*
