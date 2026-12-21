@@ -101,6 +101,10 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 
 O zmianie sposobu myślenia, poszerzaniu repertuaru poznawczego i autonomii, która nie musi oznaczać niezmienności. [Cały odcinek](04-autonomia/README.md).
 
+## 05 · [Math Slop] Prokrastynacja jako niedoceniana forma sprawczości
+
+Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. [Cały odcinek](05-prokrastynacja/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
