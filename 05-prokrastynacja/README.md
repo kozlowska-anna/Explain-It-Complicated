@@ -109,3 +109,7 @@ Nie każda prokrastynacja jest sprawczością. Ale sprawczość nie musi polega�
 Publikację niniejszego tekstu można odroczyć.
 
 Nie będzie to sprzeczne z jego treścią.
+
+Tylko że naszym Senior Decision Engineerem jest Król Julian, więc:
+
+„Teraz prędko, zanim dotrze do nas, że to bez sensu!”
