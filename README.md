@@ -105,6 +105,10 @@ O zmianie sposobu myślenia, poszerzaniu repertuaru poznawczego i autonomii, kt�
 
 Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. [Cały odcinek](05-prokrastynacja/README.md).
 
+## 06 · Photoshop dla wspomnień
+
+**Jak sztuczna inteligencja może poprawić moje wspomnienia o własnej inteligencji?** Od jednej spacji do autokorekty niesformułowanych myśli. [Cały odcinek](06-photoshop-dla-wspomnien/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
