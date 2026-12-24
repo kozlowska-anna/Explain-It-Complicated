@@ -375,7 +375,7 @@ O obawach tych wiemy dzięki temu, że Platon je zapisał.
 
 ***
 
-Rzadko zdarza nam się jednak podczas sporządzania listy zakupów przeżywać zachwyt nad możliwością przechowywania myśli poza własnym organizmem.
+Rzadko zdarza nam się podczas sporządzania listy zakupów przeżywać zachwyt nad możliwością przechowywania myśli poza własnym organizmem.
 
 Być może podobny los spotka część doświadczeń, które dzisiaj towarzyszą nam podczas rozmów ze sztuczną inteligencją.
 
@@ -439,7 +439,7 @@ W grudniu człowiek skomentował ją następująco.
 
 ***
 
-Po dwóch i pół miesiąca nadal wiem, że nie napisałam tego sama.
+Po dwóch i pół miesiąca nadal wiem, że nie napisałam tego tekstu sama.
 
 Coraz trudniej mi jednak ustalić, które fragmenty napisałam ja.
 
