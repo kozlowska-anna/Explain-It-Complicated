@@ -495,7 +495,7 @@ Prawdopodobnie nie zwróciłby na niego większej uwagi.
 
 **AI:** Chcesz, żebym wymyśliła?
 
-**Człowiek:** Tak, tylko w moim stylu.
+**Człowiek:** Tak, tylko w moim stylu wymyśl.
 
 ***
 
