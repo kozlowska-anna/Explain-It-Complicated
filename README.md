@@ -109,6 +109,10 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 
 **Jak sztuczna inteligencja może poprawić moje wspomnienia o własnej inteligencji?** Od jednej spacji do autokorekty niesformułowanych myśli. [Cały odcinek](06-photoshop-dla-wspomnien/README.md).
 
+## 08 · Niedokończoność jako wartość
+
+**Czy Wszechświat ma backlog?** Od Philipa K. Dicka do współczynnika reprodukcji zadań i zaległości z włoskiego. [Cały odcinek](08-niedokonczonosc/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
