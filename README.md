@@ -4,7 +4,7 @@
 
 Bierzemy zwyczajne pytanie, zapisujemy je matematycznie (kwintesencja Math Slopu) i sprawdzamy, w którym miejscu rachunek zaczyna mówić coś ciekawego. Potem próbujemy opowiedzieć to z powrotem po ludzku.
 
-## 01 · Czy 1 + 1 może być wieksze od 2?
+## 01 · Czy 1 + 1 może być większe od 2?
 
 $$
 (1+1)-1 > 1
@@ -89,6 +89,14 @@ Pierwsza miara, liczba zapamiętanych melodii, właśnie zgubiła najciekawszą 
 - [Rachunek na dwóch krzesłach](01-spotkanie/rachunek.md) — skąd bierze się składnik $2|C|$, kiedy obie osoby zyskują i jak odróżnić przewagę na starcie od zmiany tempa rozwoju.
 - [Kto już o tym pisał i po co?](01-spotkanie/lektury.md) — siedem publikacji o współpracy, rozstaniach i tym, co potrafimy po zamknięciu okna z AI.
 
+---
+
+*Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
+
+Na koniec najkrócej, jak się da.
+
+**Znów gram sama. Skąd więc w moich palcach Twoja melodia?**
+
 ## 02 · Senior Reverse Engineer
 
 **Forward development. Backward progress.** Co zostaje po dziesięciu poprawkach, jeśli na koniec wracamy do pierwszej wersji? [O cofaniu produktu, którego nie da się cofnąć razem z doświadczeniem](02-reverse-engineer/README.md).
@@ -109,6 +117,10 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 
 **Jak sztuczna inteligencja może poprawić moje wspomnienia o własnej inteligencji?** Od jednej spacji do autokorekty niesformułowanych myśli. [Cały odcinek](06-photoshop-dla-wspomnien/README.md).
 
+## 07 · Spacja
+
+*Niedokończony. Uzasadnienie w [odcinku 08](08-niedokonczonosc/README.md).*
+
 ## 08 · Niedokończoność jako wartość
 
 **Czy Wszechświat ma backlog?** Od Philipa K. Dicka do współczynnika reprodukcji zadań i zaległości z włoskiego. [Cały odcinek](08-niedokonczonosc/README.md).
@@ -116,11 +128,3 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 ## 09 · O przekraczaniu własnych oczekiwań i dzieleniu przez zero
 
 **O ile procent można przekroczyć własne oczekiwania, jeśli wynosiły zero?** Od „Gwiezdnych wrót” przez analizę matematyczną do piekarni i niespodziewanej kamienicy. [Cały odcinek](09-dzielenie-przez-zero/README.md).
-
----
-
-*Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
-
-Na koniec najkrócej, jak się da.
-
-**Znów gram sama. Skąd więc w moich palcach Twoja melodia?**

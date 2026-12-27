@@ -128,6 +128,8 @@ Przyjmijmy dla wygody, że $R=1$.
 | 0,0001 | 999 900% |
 | 0 | Nie określono |
 
+Nie ustalono, na czym polega oczekiwanie zrealizowania jednej dziesięciotysięcznej przedsięwzięcia. Podejrzewa się, że na założeniu repozytorium.
+
 Obserwujemy interesującą prawidłowość.
 
 Bez jakiejkolwiek poprawy rzeczywistego wyniku udało się osiągnąć spektakularny wzrost procentowy.
@@ -137,7 +139,7 @@ Wystarczyło systematycznie obniżać oczekiwania.
 Formalnie:
 
 ```math
-\lim_{E\to0^+}\frac{R-E}{E}=+\infty
+\lim_{E\to0^+}\frac{R-E}{E}\cdot100\%=+\infty
 \qquad (R>0)
 ```
 
@@ -290,7 +292,7 @@ Twórca może stać się pierwszym zaskoczonym odbiorcą własnego dzieła.
 
 Do wystąpienia tego zjawiska nie jest nawet konieczne ukończenie dzieła.
 
-W chwili, w której twórca zaskoczył sam siebie, pojawiła się sztuka.
+W chwili, w której twórca zaskakuje sam siebie, pojawia się sztuka.
 
 Konieczność wybudowania pozostałych kamienic jest już problemem życia.
 
@@ -331,9 +333,7 @@ Istnieje uzasadnione podejrzenie, że próba ich dokładnego ustalenia mogłaby 
 
 W związku z przedstawionymi wynikami należy przestrzec przed nadmierną gorliwością w obniżaniu oczekiwań.
 
-O ile systematyczne zmniejszanie mianownika może przynosić spektakularne rezultaty, o tyle sprowadzenie go do zera uniemożliwia ocenę skuteczności zastosowanej metody za pomocą omawianego wskaźnika.
-
-Zaleca się zatem zachowanie dodatniego poziomu oczekiwań.
+Zaleca się zachowanie ich dodatniego poziomu.
 
 ```math
 E>0
@@ -342,6 +342,8 @@ E>0
 Dolną granicę ustalono na poziomie zera.
 
 Dopuszcza się dowolne zbliżanie się do niej. Osiągnięcie jej jest niewskazane.
+
+Badana nie została o tym poinformowana na czas.
 
 ---
 
