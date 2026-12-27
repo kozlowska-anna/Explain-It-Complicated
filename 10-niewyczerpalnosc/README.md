@@ -339,13 +339,11 @@ Pusty backlog informuje nas o stanie naszej wiedzy na temat przyszłych przedsi�
 
 Nie informuje nas o liczbie przedsięwzięć, które przyjdą nam do głowy jutro.
 
-W szczególności nie informuje nas, co się stanie, jeżeli wieczorem postanowimy obejrzeć film science fiction klasy B.
-
-Model nie uwzględniał filmów klasy B.
+Model nie uwzględniał filmów science fiction klasy B.
 
 ## 12. Wniosek
 
-W poprzedniej publikacji sformułowano następującą konkluzję:
+W odcinku 08 sformułowano następującą konkluzję:
 
 > **Niedokończoność świata jest zaproszeniem do współtworzenia.**
 
@@ -361,13 +359,13 @@ Pozostaje ustalić, z którym przypadkiem mamy do czynienia w rzeczywistości.
 
 Dopuszcza się również możliwość wystąpienia obu zjawisk jednocześnie.
 
+**Być może najwyższym osiągnięciem twórcy jest stworzenie czegoś ukończonego, czego możliwości nie da się wyczerpać.**
+
 Do tej pory rozpatrywano sprawę głównie z punktu widzenia nadawcy zaproszenia.
 
 Dlaczego właściwie ktoś miałby je przyjąć?
 
 **Niewyczerpalność sprawia, że zawsze może być coś do odkrycia. Ciekawość sprawia, że komuś chce się to odkrywać.**
-
-**Być może najwyższym osiągnięciem twórcy jest stworzenie czegoś ukończonego, czego możliwości nie da się wyczerpać.**
 
 ---
 
@@ -407,7 +405,7 @@ Tekst pozostał ten sam.
 
 Czytelnik nie.
 
-W trakcie recenzji niniejszej publikacji recenzent poinformował, że podczas recenzowania poprzedniej publikacji również nie zauważył omawianej różnicy.
+W trakcie recenzji niniejszej publikacji recenzent poinformował, że podczas recenzowania odcinka 08 również nie zauważył omawianej różnicy.
 
 Uzyskano replikację wyniku.
 
