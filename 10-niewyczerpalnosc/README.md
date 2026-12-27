@@ -361,6 +361,12 @@ Pozostaje ustalić, z którym przypadkiem mamy do czynienia w rzeczywistości.
 
 Dopuszcza się również możliwość wystąpienia obu zjawisk jednocześnie.
 
+Do tej pory rozpatrywano sprawę głównie z punktu widzenia nadawcy zaproszenia.
+
+Dlaczego właściwie ktoś miałby je przyjąć?
+
+**Niewyczerpalność sprawia, że zawsze może być coś do odkrycia. Ciekawość sprawia, że komuś chce się to odkrywać.**
+
 **Być może najwyższym osiągnięciem twórcy jest stworzenie czegoś ukończonego, czego możliwości nie da się wyczerpać.**
 
 ---
