@@ -339,7 +339,7 @@ W pierwotnych założeniach miała to być krótka rozprawka o dzieleniu przez z
 
 Nie przewidywano sformułowania strategii rozwoju osobistego, ponownego odkrycia roli ciekawości ani powiązania uzyskanych wyników z teorią sztuki.
 
-Autorka jest nieco zaskoczona.
+**Autorka jest nieco zaskoczona.**
 
 W świetle przyjętej w punkcie 11 definicji okoliczność ta może mieć daleko idące konsekwencje dla klasyfikacji niniejszej publikacji.
 
