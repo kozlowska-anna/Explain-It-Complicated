@@ -113,6 +113,10 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 
 **Czy Wszechświat ma backlog?** Od Philipa K. Dicka do współczynnika reprodukcji zadań i zaległości z włoskiego. [Cały odcinek](08-niedokonczonosc/README.md).
 
+## 09 · O przekraczaniu własnych oczekiwań i dzieleniu przez zero
+
+**O ile procent można przekroczyć własne oczekiwania, jeśli wynosiły zero?** Od „Gwiezdnych wrót” przez analizę matematyczną do piekarni i niespodziewanej kamienicy. [Cały odcinek](09-dzielenie-przez-zero/README.md).
+
 ---
 
 *Pytanie i zapis nierówności pochodzą od autorki repozytorium. Tekst powstał w rozmowie z ChatGPT, 18 grudnia 2026 r.*
