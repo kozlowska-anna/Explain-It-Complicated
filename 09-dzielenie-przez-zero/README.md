@@ -327,6 +327,22 @@ Nie ustalono optymalnych wartości poszczególnych parametrów.
 
 Istnieje uzasadnione podejrzenie, że próba ich dokładnego ustalenia mogłaby utrudnić realizację punktu czwartego.
 
+### Uwaga dotycząca stosowania zaleceń
+
+W związku z przedstawionymi wynikami należy przestrzec przed nadmierną gorliwością w obniżaniu oczekiwań.
+
+O ile systematyczne zmniejszanie mianownika może przynosić spektakularne rezultaty, o tyle sprowadzenie go do zera uniemożliwia ocenę skuteczności zastosowanej metody za pomocą omawianego wskaźnika.
+
+Zaleca się zatem zachowanie dodatniego poziomu oczekiwań.
+
+```math
+E>0
+```
+
+Dolną granicę ustalono na poziomie zera.
+
+Dopuszcza się dowolne zbliżanie się do niej. Osiągnięcie jej jest niewskazane.
+
 ---
 
 ## Epilog
