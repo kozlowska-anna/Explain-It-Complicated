@@ -119,7 +119,7 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 
 ## 07 · Spacja
 
-*Niedokończony. Uzasadnienie w [odcinku 08](08-niedokonczonosc/README.md).*
+*Niedokończony. Uzasadnienie w [odcinku 08](08-niedokonczonosc/README.md), częściowo podważone w [odcinku 10](10-niewyczerpalnosc/README.md).*
 
 ## 08 · Niedokończoność jako wartość
 
@@ -128,3 +128,7 @@ Od ergonomicznej apokalipsy i backlogu wieczystego do aksjomatu odraczalności. 
 ## 09 · O przekraczaniu własnych oczekiwań i dzieleniu przez zero
 
 **O ile procent można przekroczyć własne oczekiwania, jeśli wynosiły zero?** Od „Gwiezdnych wrót” przez analizę matematyczną do piekarni i niespodziewanej kamienicy. [Cały odcinek](09-dzielenie-przez-zero/README.md).
+
+## 10 · O niedokończoności i niewyczerpalności
+
+**Czy można ukończyć Wszechświat bez konieczności zwalniania działu rozwoju?** Od smaczków na stronie 47 do ponownej kontroli backlogu Wszechświata. [Cały odcinek](10-niewyczerpalnosc/README.md).
